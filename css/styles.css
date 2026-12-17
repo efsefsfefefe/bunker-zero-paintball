@@ -494,5 +494,51 @@ body{
     font-size: 0.85rem;
   }
 }
+/* BOTÓN FLOTANTE DE WHATSAPP (OCULTO EN PC/LAPTOP) */
+.wa-float-mobile {
+  display: none;
+}
+
+/* MODO CELULAR VERTICAL */
+@media (max-width: 720px) {
+  /* Espacio abajo para que el botón flotante nunca tape el footer */
+  body {
+    padding-bottom: 5.5rem;
+  }
+
+  /* Todo fluye en columna vertical bien alineada */
+  .hero,
+  .packages,
+  .location-booking {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  /* Botón flotante tipo barra inferior fija de app */
+  .wa-float-mobile {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    position: fixed;
+    left: 5%;
+    right: 5%;
+    bottom: 1rem;
+    z-index: 200;
+    background-color: #25d366;
+    color: #0b140d;
+    font-weight: 800;
+    font-size: 0.98rem;
+    text-decoration: none;
+    padding: 0.95rem 1.2rem;
+    border-radius: 999px;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45);
+  }
+
+  .wa-float-mobile:active {
+    transform: scale(0.98);
+  }
+}
 
 }
