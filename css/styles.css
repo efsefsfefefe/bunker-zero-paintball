@@ -499,46 +499,167 @@ body{
   display: none;
 }
 
-/* MODO CELULAR VERTICAL */
+/* ESTRUCTURA VERTICAL PARA CELULAR (NO ALTERA PC) */
 @media (max-width: 720px) {
-  /* Espacio abajo para que el botón flotante nunca tape el footer */
-  body {
-    padding-bottom: 5.5rem;
+  /* 1. Logo y nombre arriba, limpios y centrados */
+  .navbar {
+    justify-content: center;
+    padding: 1rem 5%;
   }
 
-  /* Todo fluye en columna vertical bien alineada */
-  .hero,
-  .packages,
-  .location-booking {
+  .logo {
+    font-size: 1.5rem;
+    gap: 0.6rem;
+  }
+
+  .logo-img {
+    height: 38px;
+  }
+
+  .nav-links,
+  .menu-btn {
+    display: none;
+  }
+
+  /* Portada corta y vertical para ir directo al grano */
+  .hero {
+    min-height: auto;
+    padding: 2.2rem 5% 2.4rem;
+    text-align: center;
+  }
+
+  .hero-content {
     display: flex;
     flex-direction: column;
-    align-items: stretch;
-  }
-
-  /* Botón flotante tipo barra inferior fija de app */
-  .wa-float-mobile {
-    display: flex;
     align-items: center;
-    justify-content: center;
-    gap: 0.5rem;
-    position: fixed;
-    left: 5%;
-    right: 5%;
-    bottom: 1rem;
-    z-index: 200;
-    background-color: #25d366;
-    color: #0b140d;
-    font-weight: 800;
-    font-size: 0.98rem;
-    text-decoration: none;
-    padding: 0.95rem 1.2rem;
-    border-radius: 999px;
-    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45);
+    width: 100%;
   }
 
-  .wa-float-mobile:active {
-    transform: scale(0.98);
+  .badge {
+    font-size: 0.75rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+    line-height: 1.15;
+    margin-bottom: 0.75rem;
+  }
+
+  .hero-text {
+    font-size: 0.98rem;
+    line-height: 1.5;
+    margin-bottom: 1.4rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    width: 100%;
+    gap: 0.75rem;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+    text-align: center;
+    padding: 0.85rem 1rem;
+    font-size: 0.95rem;
+  }
+
+  /* 2. Paquetes y promos en 1 sola columna vertical, bien legibles */
+  .packages {
+    padding: 2.4rem 5%;
+  }
+
+  .section-header {
+    text-align: center;
+    margin-bottom: 1.5rem;
+  }
+
+  .section-header h2 {
+    font-size: 1.65rem;
+    margin-bottom: 0.35rem;
+  }
+
+  .section-header p {
+    font-size: 0.94rem;
+  }
+
+  .packages-grid {
+    grid-template-columns: 1fr;
+    gap: 1.1rem;
+  }
+
+  .packages-grid .package-card:last-child {
+    grid-column: auto;
+  }
+
+  .package-card {
+    padding: 1.35rem 1.15rem;
+    gap: 0.9rem;
+    border-radius: 12px;
+  }
+
+  .pkg-tag {
+    font-size: 0.76rem;
+    padding: 0.25rem 0.65rem;
+  }
+
+  .package-card h3 {
+    font-size: 1.25rem;
+  }
+
+  .price {
+    font-size: 1.75rem;
+  }
+
+  .price span {
+    font-size: 0.85rem;
+  }
+
+  .pkg-features {
+    font-size: 0.92rem;
+    gap: 0.5rem;
+  }
+
+  .package-card .btn {
+    width: 100%;
+    text-align: center;
+    padding: 0.8rem 1rem;
+    font-size: 0.92rem;
+  }
+
+  /* 3. Más abajo: ubicación, horarios y reserva en vertical */
+  .location-booking {
+    padding: 2.4rem 5%;
+  }
+
+  .booking-layout {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .info-card,
+  .booking-form {
+    padding: 1.4rem 1.15rem;
+    border-radius: 12px;
+  }
+
+  .info-list {
+    font-size: 0.92rem;
+    gap: 0.75rem;
+  }
+
+  .booking-form input,
+  .booking-form select {
+    padding: 0.8rem 0.9rem;
+    font-size: 1rem;
+  }
+
+  .footer {
+    padding: 1.5rem 5%;
+    font-size: 0.85rem;
   }
 }
+
 
 }
