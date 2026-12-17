@@ -350,20 +350,24 @@ body{
   color: var(--accent-orange);
 }
 
-/* DISEÑO ADAPTABLE (CELULAR Y TABLET) */
+/* DISEÑO ADAPTABLE (CELULAR Y TABLET) - VERSIÓN CON MÁS AIRE */
 @media (max-width: 900px) {
-  .packages-grid {
-    grid-template-columns: 1fr;
-  }
-
+  .packages-grid,
   .booking-layout {
     grid-template-columns: 1fr;
+    gap: 1.8rem;
   }
 }
 
 @media (max-width: 720px) {
+  /* Barra superior más limpia */
+  .navbar {
+    padding: 1rem 5%;
+  }
+
   .menu-btn {
     display: block;
+    padding: 0.45rem 0.8rem;
   }
 
   .nav-links {
@@ -374,7 +378,7 @@ body{
     right: 0;
     background-color: var(--bg-surface);
     border-bottom: 1px solid var(--tactical-border);
-    padding: 1rem 6%;
+    padding: 1.25rem 6%;
   }
 
   .nav-links.active {
@@ -383,6 +387,112 @@ body{
 
   .nav-links ul {
     flex-direction: column;
-    gap: 1rem;
+    gap: 1.1rem;
+    text-align: center;
   }
+
+  /* Portada más armoniosa y centrada en celular */
+  .hero {
+    min-height: auto;
+    padding: 4.5rem 6% 3.5rem;
+    text-align: center;
+  }
+
+  .hero-content {
+    margin: 0 auto;
+  }
+
+  .hero h1 {
+    font-size: 2.1rem;
+    line-height: 1.2;
+    margin-bottom: 1rem;
+  }
+
+  .hero-text {
+    font-size: 1rem;
+    line-height: 1.65;
+    margin-bottom: 2rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    gap: 0.9rem;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+    padding: 0.95rem 1.2rem;
+  }
+
+  /* Más aire entre secciones */
+  .packages,
+  .location-booking {
+    padding: 4rem 6%;
+  }
+
+  .section-header {
+    text-align: center;
+    margin: 0 auto 2.5rem;
+  }
+
+  .section-header h2 {
+    font-size: 1.75rem;
+    margin-bottom: 0.6rem;
+  }
+
+  /* Tarjetas de paquetes más limpias y fáciles de leer */
+  .package-card {
+    padding: 1.8rem 1.5rem;
+    gap: 1.35rem;
+    text-align: center;
+    align-items: center;
+  }
+
+  .pkg-features {
+    text-align: left;
+    width: 100%;
+    gap: 0.75rem;
+    font-size: 0.94rem;
+    padding-left: 0.25rem;
+  }
+
+  .package-card .btn {
+    width: 100%;
+    padding: 0.95rem 1.2rem;
+    margin-top: 0.25rem;
+  }
+
+  /* Info y formulario cómodos para tocar con el dedo */
+  .info-card,
+  .booking-form {
+    padding: 1.8rem 1.4rem;
+  }
+
+  .info-card h3,
+  .booking-form h3 {
+    text-align: center;
+    margin-bottom: 1.25rem;
+  }
+
+  .booking-form {
+    gap: 0.85rem;
+  }
+
+  .booking-form input,
+  .booking-form select {
+    padding: 0.85rem 1rem;
+    font-size: 1rem; /* Evita que el celular haga zoom automático al escribir */
+  }
+
+  .btn-full {
+    padding: 1rem;
+    margin-top: 0.75rem;
+  }
+
+  .footer {
+    padding: 2rem 6%;
+    font-size: 0.85rem;
+  }
+}
+
 }
